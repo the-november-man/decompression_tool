@@ -1,0 +1,7 @@
+[package]
+name = "decompression_tool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zip = "=5.1.1"
