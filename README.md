@@ -29,4 +29,4 @@ During execution, the program:
 
 ---
 
-This project is intentionally kept simple and beginner-friendly to focus on understanding Rust fundamentals. Comments have been added for a better undersatnding of what the code does.
+This project is intentionally kept simple and beginner-friendly to focus on understanding Rust fundamentals. Comments have been added for a better understanding of what the code does.
